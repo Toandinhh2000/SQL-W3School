@@ -38,11 +38,11 @@ Select * from bang1;
 ## Delete from: xóa bảng
 
 ```sql
-Đinh Xuân Toàn, [8/29/2025 2:48 PM]
+Đinh Xuân Toàn,
 DELETE FROM bang5
 WHERE bang5_id = 2;
 
-Đinh Xuân Toàn, [8/29/2025 2:49 PM]
+Đinh Xuân Toàn,
 DROP TABLE bang5;
 ```
 
